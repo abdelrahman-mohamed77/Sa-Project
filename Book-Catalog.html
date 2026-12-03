@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<head>
+
+    <title>Book Catalog</title>
+    <link rel="stylesheet" href="Book-catalog.css">
+</head>
+
+
+<body>
+    <header>
+        <nav class="navbar">
+            <p class="logo">Book Store</p>
+            <ul>
+                <li> <a href="index.html">Home</a></li>
+                <li> <a href="#">Shop</a></li>
+                <li> <a href="cart.html">Cart </a></li>
+                <li> <a href="#">Profile</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="signup.html">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+    <h1>Our Books</h1>
+    <main>
+        <div id="search-container">
+            <input type="text" id="search" placeholder="Search books">
+            <select id="category">
+                <option value="all">All categories</option>
+                <optgroup label="Genres">
+                    <option value="Fiction">Fiction</option>
+                    <option value="Romance">Romance</option>
+                    <option value="Science">Science</option>
+                    <option value="History">History</option>
+                </optgroup>
+                <optgroup label="Language">
+                    <option value="Arabic">Arabic</option>
+                    <option value="English">English</option>
+                </optgroup>
+            </select>
+        </div>
+        <div id="books">
+            <div class="card" data-category="Fiction" data-language="Arabic" data-price="13.99" data-id="1">
+                <img src="https://m.media-amazon.com/images/I/41omJqSEUYL._AC_UF1000,1000_QL80_.jpg">
+                <div class="container">
+                    <h4><b>Utopia</b></h4>
+                    <p>Price: $13.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                    <a class="details" href="book.html?id=1">View Details</a>
+                </div>
+            </div>
+            <div class="card" data-category="Romance" data-language="English" data-price="9.99" data-id="2">
+                <img src="https://m.media-amazon.com/images/I/81mdJ6OHO5L._AC_UF1000,1000_QL80_.jpg">
+                <div class="container">
+                    <h4><b>P. S. I like you</b></h4>
+                    <p>Price: $9.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                    <a class="details" href="book.html?id=2">View Details</a>
+                </div>
+            </div>
+            <div class="card" data-category="Science" data-language="English" data-price="15.99" data-id="3">
+                <img src="https://m.media-amazon.com/images/I/71QOmtE-oaL._AC_UF1000,1000_QL80_.jpg">
+                <div class="container">
+                    <h4><b>The magic of reality</b></h4>
+                    <p>Price: $15.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                    <a class="details" href="book.html?id=3">View Details</a>
+                </div>
+            </div>
+            <div class="card" data-category="History" data-language="Arabic" data-price="12.99" data-id="4">
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqZ31wXqgNWN5xP0MJTBaz3xnvVOpZ1cmsS0Zimaarsw&s=10">
+                <div class="container">
+                    <h4><b>قصة الحضارة</b></h4>
+                    <p>Price: $12.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                    <a class="details" href="book.html?id=4">View Details</a>
+                </div>
+
+            </div>
+            <div class="card" data-category="Fiction" data-language="English" data-price="16.99" data-id="5">
+                <img src="https://m.media-amazon.com/images/I/8171iW7NWRL._AC_UF1000,1000_QL80_.jpg">
+                <div class="container">
+                    <h4><b>A wrinkle in time</b></h4>
+                    <p>Price: $16.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                    <a class="details" href="book.html?id=5">View Details</a>
+                </div>
+            </div>
+            <div class="card" data-category="Romance" data-language="Arabic" data-price="10.99" data-id="6">
+                <img
+                    src="https://cdn.aseeralkotb.com/storage/media/576022/conversions/%D8%A3%D9%86%D8%AA-%D9%84%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A1-%D8%A7%D9%84%D8%A3%D9%88%D9%84-16012-1000x1500-webp.webp">
+                <div class="container">
+                    <h4><b>انت لي</b></h4>
+                    <p>Price: $10.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                    <a class="details" href="book.html?id=6">View Details</a>
+                </div>
+            </div>
+        </div>
+        <p id="no-results" style="display: none; text-align: center; font-size: 1.1rem; color: #6b7280;">
+            No matching books found.
+        </p>
+
+    </main>
+    <footer>
+        <div>
+            <h3> Quick Links</h3>
+            <a href="#">Home</a>
+            <a href="#">Shop</a>
+            <a href="#">Cart</a>
+            <a href="#">Profile</a>
+        </div>
+
+        <div>
+            <h3> Contact us</h3>
+            <p class="Email"> book_store@gmail.com</p>
+            <p class="ads"> book_store street </p>
+        </div>
+
+        <div>
+            <h3> Follow US</h3>
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+        </div>
+
+
+
+        <p class="footer-credit">©Created by BookStoreTeam </p>
+
+    </footer>
+    <script src="Book-Catalog.js"></script>
+</body>
+
+</html>
