@@ -118,50 +118,68 @@ footer p {
 }
 
 
-#search {
-    width: 300px;
-    padding: 8px;
-    border-radius: 4px;
-    border: 1px solid var(--secondary-color);
-    transition: transform 0.3s ease;
-}
-
-#category {
-    width: 150px;
-    padding: 8px;
-    border-radius: 4px;
-    border: 1px solid var(--secondary-color);
-    transition: transform 0.3s ease;
-    margin-left: 10px;
-}
-
-#category:focus {
-    outline: none;
-    border-color: var(--accent-color);
-    background-color: var(--primary-color);
-}
-
-#search:hover {
-    transform: scale(1.005);
-    transition: transform 0.3s ease;
-}
-
-#category:hover {
-    transform: scale(1.005);
-    transition: transform 0.3s ease;
-}
-
 #search-container {
     display: flex;
     justify-content: center;
-    margin-bottom: 20px;
+    align-items: center;
+    gap: 12px;
+    max-width: 650px;
+    margin: 0 auto 30px;
+    flex-wrap: wrap;
+}
+
+#search {
+    flex: 1;
+    min-width: 240px;
+    padding: 12px 16px;
+    font-size: 1rem;
+    font-family: inherit;
+    color: var(--text-color);
+    background-color: #ffffff;
+    border: 1.5px solid color-mix(in srgb, var(--secondary-color) 35%, transparent);
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+#search::placeholder {
+    color: color-mix(in srgb, var(--text-color) 55%, transparent);
+}
+
+#search:hover {
+    border-color: var(--secondary-color);
 }
 
 #search:focus {
     outline: none;
     border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-color) 15%, transparent);
 }
 
+#category {
+    min-width: 190px;
+    padding: 12px 16px;
+    font-size: 1rem;
+    font-family: inherit;
+    font-weight: 500;
+    color: var(--text-color);
+    background-color: #ffffff;
+    border: 1.5px solid color-mix(in srgb, var(--secondary-color) 35%, transparent);
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    cursor: pointer;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+#category:hover {
+    border-color: var(--secondary-color);
+}
+
+#category:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-color) 15%, transparent);
+}
 .card {
     padding: 12px;
     border-radius: 8px;
