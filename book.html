@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Details</title>
+    <link rel="stylesheet" href="book.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+                    <p class="logo">Book Store</p>
+            <ul>
+                <li> <a href="index.html">Home</a></li>
+                <li> <a href="Book-Catalog.html">Shop</a></li>
+                <li> <a href="cart.html">Cart</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="signup.html">Sign Up</a></li>
+            </ul>   
+        </nav>
+    </header>
+
+    <main class="book" id="book" hidden>
+
+    <img id="book-image" alt="">
+
+    <div class="book-info">
+        <h1 id="book-title"></h1>
+
+        <p id="book-price"></p>
+
+        <p id="book-author"></p>
+
+        <p id="book-description" dir="auto"></p>
+
+
+        <div class="book-buttons">
+            <button id="add-button" class="cart-btn">Add to Cart</button>
+
+            <button class="details-btn" onclick="window.location.href='Book-Catalog.html'">
+                Back to Catalog
+            </button>
+        </div>
+    </div>
+
+</main>
+
+    <footer>
+        <div>
+            <h3> Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="#">Shop</a>
+            <a href="#">Cart</a>
+        </div>
+
+        <div>
+            <h3> Contact us</h3>
+            <p class="Email"> book_store@gmail.com</p>
+            <p class="ads"> book_store street </p>
+        </div>
+
+        <div>
+            <h3> Follow US</h3>
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+        </div>
+        <p class="footer-credit">©Created by BookStoreTeam </p>
+        
+    </footer>
+    <script src="book.js"></script>
+</body>
+</html>
+
