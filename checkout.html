@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title> Checkout </title>
+    <link rel="stylesheet" href="home_style.css">
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+                    <p class="logo">Book Store</p>
+            <ul>
+                <li> <a href="index.html">Home</a></li>
+                <li> <a href="Book-Catalog.html">Shop</a></li>
+                <li> <a href="cart.html">Cart</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="signup.html">Sign Up</a></li>
+            </ul>   
+        </nav>
+    </header>
+
+<div class="checkout_cont">
+    <h1>Checkout</h1>
+
+    <div class="checkout-sec" id="cartitem">
+        <h2>Order Items</h2>
+    </div>
+
+    <div class="checkout-sec" id="voucherbox">
+        <h2>voucher code</h2>
+        <input type="text" id="voucher" placeholder="Enter discount code" />
+        <button type="button" id="applyvoucher">Apply</button>
+        <p class="total">total after voucher: <span>60$</span></p>
+    </div>
+
+    <div class="checkout-sec" id="customer-info-box">
+        <h2>customer information</h2>
+
+        <div class="form">
+            <label for="custname">name</label>
+            <input type="text" id="custname" placeholder="enter your name" />
+        </div>
+
+        <div class="form">
+            <label for="custphone">phone number</label>
+            <input type="tel" id="custphone" placeholder="enter your phone number" />
+        </div>
+
+        <div class="form">
+            <label for="custaddress">address</label>
+            <input type="text" id="custaddress" placeholder="Enter delivery address" />
+        </div>
+    </div>
+
+    <div class="checkout-sec" id="summary">
+        <h2>order summary</h2>
+
+        <p>Subtotal: <span id="subtotal-val">$0.00</span></p>
+        <p>Discount: <span id="discount-val">$0.00</span></p>
+        <p>shipping: <span id="shipping-val">$0.00</span></p>
+        <p>Final Total: <span id="final-total-val">$0.00</span></p>
+
+        <div class="payment-box">
+            <p>payment method:</p>
+            <label>
+                <input type="radio" name="payment" value="Cash" checked /> Cash 
+            </label>
+            <label>
+                <input type="radio" name="payment" value="Visa" /> Visa
+            </label>
+
+           
+        </div>
+
+        <button type="button" onclick="placeorder();" id="place-order">Place Order</button>
+    </div>
+    
+</div>
+
+<footer>
+    <div>
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="Book-catalog.html">Shop</a>
+        <a href="cart.html">Cart</a>
+    </div>
+
+    <div>
+        <h3>Contact us</h3>
+        <p class="Email">book_store@gmail.com</p>
+        <p class="ads">book_store street</p>
+    </div>
+
+    <div>
+        <h3>Follow US</h3>
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+    </div>
+    <p class="footer-credit">©Created by BookStoreTeam</p>
+</footer>
+
+<script src="checkout.js"></script>
+</body>
+</html>

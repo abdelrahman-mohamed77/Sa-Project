@@ -1,0 +1,63 @@
+:root {
+  --primary-color: #f2f4f3;
+  --secondary-color: #42362a;
+  --accent-color: #49111c;
+  --text-color: #2b1e16;
+  --button-bg-color: #431a19;
+  --button-text-color: #f2f4f3;
+  --button-hover-bg-color: #432818;
+  --button-hover-text-color: #ffffff;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f5f5;
+  color: var(--text-color);
+}
+
+.checkout_cont {
+  width: 75%;
+  margin: auto;
+  padding: 12px 1px;
+}
+
+.checkout-sec {
+  background: white;
+  padding: 18px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  width: 80%;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  background: var(--button-bg-color);
+  color: var(--button-text-color);
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--button-hover-bg-color);
+  color: var(--button-hover-text-color);
+}
+
+#place-order {
+  width: 100%;
+  padding: 11px;
+  margin-top: 10px;
+}
