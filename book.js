@@ -73,24 +73,42 @@ if (book != undefined) {
 
 // Add book to cart
 
-addButton.addEventListener("click", function() {
-
-    let quantity = localStorage.getItem("cart_" + id);
-
-    if (quantity == null) {
-        quantity = 1;
-    } else {
-        quantity = parseInt(quantity) + 1;
+    function getCart() {
+        return JSON.parse(localStorage.getItem("cart")) || [];
     }
 
-    localStorage.setItem("cart_" + id, quantity);
+    function saveCart(cart) {
+        localStorage.setItem("cart", JSON.stringify(cart));
+    }
 
-    addButton.textContent = "Added!";
-    addButton.disabled = true;
+    function addToCart(newItem) {
+        const cart = getCart();
+        const existing = cart.find((item) => item.id === newItem.id);
 
-    setTimeout(function() {
-        addButton.textContent = "Add to Cart";
-        addButton.disabled = false;
-    }, 1000);
+        if (existing) {
+            existing.qty += 1;
+        } else {
+            cart.push({ ...newItem, qty: 1 });
+        }
 
-});}
+        saveCart(cart);
+    }
+
+    addButton.addEventListener("click", () => {
+        addToCart({
+            id: Number(id),
+            title: book.title,
+            price: book.price,
+            image: book.image
+        });
+
+        // Feedback
+        const originalText = addButton.textContent;
+        addButton.textContent = "Added!!";
+        addButton.disabled = true;
+        setTimeout(() => {
+            addButton.textContent = originalText;
+            addButton.disabled = false;
+        }, 1000);
+    });
+}
